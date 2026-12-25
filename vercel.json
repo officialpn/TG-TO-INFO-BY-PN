@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/usernam", "destination": "/api/usernam" }
+  ]
+}
